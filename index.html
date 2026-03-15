@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ritik Gwala - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #e0e0e0;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      background: rgba(15, 15, 35, 0.5);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      z-index: 1000;
+    }
+
+    nav .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 20px;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #00d4ff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 35px;
+    }
+
+    .nav-links a {
+      color: #d0d0d0;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #00d4ff;
+    }
+
+    /* Hero */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 80px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(0, 212, 255, 0.15);
+      color: #00d4ff;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(0,212,255,0.3);
+    }
+h1 {
+    font-size: 3.8rem;
+    margin-bottom: 15px;
+    background: linear-gradient(90deg, #00d4ff, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tag {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0,212,255,0.3);
+}
+    .hero-content p {
+      font-size: 1.25rem;
+      color: #b0b0ff;
+      margin-bottom: 35px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(45deg, #00d4ff, #7b5eff);
+      color: white;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(0,212,255,0.4);
+    }
+
+    .btn-outline {
+      border: 2px solid #00d4ff;
+      color: #00d4ff;
+    }
+
+    .btn-outline:hover {
+      background: rgba(0,212,255,0.1);
+    }
+
+    /* Sections */
+    section {
+      padding: 100px 0;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 60px;
+      color: #00d4ff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 20px;
+      padding: 30px;
+      transition: all 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      color: #00d4ff;
+      margin-bottom: 15px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .skill-tag {
+      background: rgba(0,212,255,0.15);
+      color: #00d4ff;
+      padding: 8px 16px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(0,212,255,0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      color: #888;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.8rem; }
+      .nav-links { gap: 20px; font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <div class="logo">Ritik Gwala</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#qualification">Qualification</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="tag">B.Tech CSE (AI) • AI/ML Enthusiast</div>
+        <h1>Hello, I'm Ritik Gwala</h1>
+        <p>
+          I am a Computer Science & Engineering (AI) student at Mandsaur University with a strong passion for Artificial Intelligence, Machine Learning, Generative AI and building intelligent systems.
+          This portfolio showcases my background, projects, skills and journey in AI & tech.
+        </p>
+
+        <div class="btn-group">
+          <a href="#contact" class="btn btn-primary">Hire / Contact Me</a>
+          <a href="https://github.com/rritikgwala-prog" target="_blank" class="btn btn-outline">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>My Achievements</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🏆 Hackathon Winner</h3>
+          <p>Secured top position in university-level AI/ML hackathon 2025 – built a plant disease detection model using CNN.</p>
+        </div>
+        <div class="card">
+          <h3>📜 AI Certification</h3>
+          <p>Completed "Deep Learning Specialization" by Andrew Ng (Coursera) with high score – 2025.</p>
+        </div>
+        <div class="card">
+          <h3>🚀 Personal AI Project</h3>
+          <p>Developed multiple AI projects including chatbot, image classifier, price predictor – deployed using Streamlit & Hugging Face.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="qualification" style="background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <h2>Key Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Python & Libraries</h3>
+          <p>Core language, NumPy, Pandas, Matplotlib, Scikit-learn</p>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>AI / ML Frameworks</h3>
+          <p>TensorFlow, Keras, PyTorch basics, Hugging Face Transformers</p>
+          <div class="skill-tags">
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">LLMs</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Web + Tools</h3>
+          <p>HTML5, CSS3, JavaScript basics, Git, Streamlit, FastAPI</p>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML/CSS</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Future Goals</h3>
+          <p>Deep dive into Large Language Models, Computer Vision, MLOps, contribute to open-source AI projects</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+  <div class="container" style="text-align:center;">
+    <h2>Contact Me</h2>
+    <p style="font-size:1.3rem; max-width:700px; margin:30px auto;">
+      Open to internships, freelance AI/ML work, research projects or just a good conversation about AI & tech.
+    </p>
+
+      </a>
+      <a href="www.linkedin.com/in/
+ritik-gwala-294930379
+" target="_blank" class="btn btn-outline">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://github.com/rritikgwala-prog" target="_blank" class="btn btn-outline">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+    </div>
+
+    <!-- New Contact Form -->
+    <div class="card" style="max-width: 600px; margin: 0 auto; padding: 40px;">
+      <h3 style="margin-bottom: 30px; color: #00d4ff;">Send me a message</h3>
+      
+      <form action="mailto:your.email@gmail.com" method="post" enctype="text/plain">
+        <div style="margin-bottom: 20px; text-align: left;">
+          <label for="name" style="display: block; margin-bottom: 8px; font-weight: 500;">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required
+                 style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid rgba(0,212,255,0.3); background: rgba(255,255,255,0.05); color: white; font-size: 1rem;">
+        </div>
+
+        <div style="margin-bottom: 20px; text-align: left;">
+          <label for="email" style="display: block; margin-bottom: 8px; font-weight: 500;">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required
+                 style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid rgba(0,212,255,0.3); background: rgba(255,255,255,0.05); color: white; font-size: 1rem;">
+        </div>
+
+        <div style="margin-bottom: 20px; text-align: left;">
+          <label for="phone" style="display: block; margin-bottom: 8px; font-weight: 500;">Phone Number (optional)</label>
+          <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210"
+                 style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid rgba(0,212,255,0.3); background: rgba(255,255,255,0.05); color: white; font-size: 1rem;">
+        </div>
+
+        <div style="margin-bottom: 30px; text-align: left;">
+          <label for="message" style="display: block; margin-bottom: 8px; font-weight: 500;">Your Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required
+                    style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid rgba(0,212,255,0.3); background: rgba(255,255,255,0.05); color: white; font-size: 1rem; resize: vertical;"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 16px; font-size: 1.1rem;">
+          Send Message
+        </button>
+      </form>
+
+      <p style="margin-top: 20px; font-size: 0.9rem; color: #aaa;">
+        Your message will open in your default email client.
+      </p>
+    </div>
+  </div>
+</section>
